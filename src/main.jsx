@@ -13,7 +13,7 @@ const projects = [
 ]
 
 const experience = [
-  { period: 'November 2026 — Present', role: 'Tech Generalist Developer', company: 'Freelance', detail: 'Full Stack, Software Engineer, Cybersecurity, Data & Analytics, Mobile Development, etc.' },
+  { period: 'November 2026 — Present', role: 'Software Enginner', company: 'Freelance', detail: 'Full Stack, Cybersecurity, Data & Analytics, Mobile Development, etc.' },
   { period: 'July - September, 2025', role: 'Developer Intern', company: 'TRINRE Insurance', detail: 'Implemented caching into an application.' },
   /*{ period: '2020 — 2022', role: 'Junior Software Engineer', company: 'Technology Projects', detail: 'Developed web features, maintained databases, and supported application releases.' },
   { period: '2018 — 2020', role: 'IT Support Technician', company: 'Technology Support', detail: 'Resolved technical issues, maintained systems, and documented support procedures.' },*/
@@ -25,13 +25,14 @@ const experience = [
   ['03', 'Cybersecurity', 'Threat modeling, application security, testing, secure architecture'],
   ['04', 'Data & Analytics', 'Python, SQL, data visualization, dashboards, reporting'],
 ]*/
-
+/*
 const skills = [
   ['Software Engineering', 'React, pending, pending'],
   ['Mobile Development', 'pending, pending, pending'],
   ['Cybersecurity', 'pending, pending, pending'],
   ['Data & Analytics', 'pending, pending, pending'],
 ]
+  */
 
 function App() {
   const [dark, setDark] = useState(true)
@@ -66,7 +67,7 @@ function App() {
 
       <header className="nav-wrap">
         <nav className="nav container" aria-label="Primary navigation">
-          <a className="brand" href="#top" onClick={closeMenu}><span>KO</span> Katoya_Ottley</a>
+          <a className="brand" href="#top" onClick={closeMenu}><span>KO</span>Katoya_Ottley</a>
           <button className="menu-button" onClick={() => setMenuOpen(!menuOpen)} aria-expanded={menuOpen} aria-label="Toggle navigation">
             <span /><span />
           </button>
@@ -214,7 +215,7 @@ function App() {
         </section>
       </main>
 
-      <footer><div className="container"><span>Katoya_Ottley © 2026</span><div><a href="#">GitHub</a><a href="#">LinkedIn</a></div></div></footer>
+      <footer><div className="container"><span>Katoya_Ottley © 2026</span><div><a href="https://github.com/stu-dent101">GitHub</a>{/*<a href="#">LinkedIn</a>*/}</div></div></footer>
     </div>
   )
 }
