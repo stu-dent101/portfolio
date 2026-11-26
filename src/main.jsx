@@ -2,6 +2,8 @@ import React, { useEffect, useState } from 'react'
 import { createRoot } from 'react-dom/client'
 import './style.css'
 
+const contactEmail = import.meta.env.VITE_CONTACT_EMAIL
+
 const projects = [
   {
     title: 'Coming Soon',
@@ -206,7 +208,7 @@ function App() {
             <p>Tell me what you&apos;re building. I&apos;m open to engineering roles, product collaborations, and ambitious technical projects.</p>
             {/*<a href="mailto:hello@example.com">hello@example.com ↗</a>*/}
           </div>
-          <form className="contact-form" action="mailto:hello@example.com" method="post" encType="text/plain">
+          <form className="contact-form" action= "mailto:katoyaottley320@gmail.com" method="post" encType="text/plain">
             <label>Name<input name="name" placeholder="Your name" required /></label>
             <label>Email<input name="email" type="email" placeholder="you@email.com" required /></label>
             <label>Message<textarea name="message" rows="5" placeholder="Tell me about the opportunity..." required /></label>
