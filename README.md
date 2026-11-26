@@ -4,6 +4,15 @@
 
 https://stu-dent101.github.io/portfolio/#top
 
+## Tech stack
+
+- React 19
+- JavaScript and JSX
+- CSS
+- Vite
+- TypeScript configuration
+- GitHub Pages
+
 
 ## Run locally
 
