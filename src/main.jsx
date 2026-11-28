@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react'
 import { createRoot } from 'react-dom/client'
 import './style.css'
 
-const contactEmail = import.meta.env.VITE_CONTACT_EMAIL
+/*const contactEmail = import.meta.env.VITE_CONTACT_EMAIL*/
 
 const projects = [
   {
